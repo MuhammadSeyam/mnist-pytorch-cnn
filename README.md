@@ -32,7 +32,7 @@ The **MNIST database** (Modified National Institute of Standards and Technology 
 
 The `CustomCNN` is designed to extract spatial hierarchies of features from the 28x28 input images. 
 
-![CNN Architecture](https://upload.wikimedia.org/wikipedia/commons/6/63/Typical_cnn.png)
+![CNN Architecture](assets/my_model_results.png)
 *A conceptual representation of a Convolutional Neural Network.*
 
 ### Layer Breakdown:
